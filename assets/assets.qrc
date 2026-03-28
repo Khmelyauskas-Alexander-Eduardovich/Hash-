@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/assets">
+        <file>HASH.svg</file>
+        <file>HASH_Splash.svg</file>
+    </qresource>
+</RCC>

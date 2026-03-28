@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Hash!
+Name[ru]=Хрясь!
+Name[ca]=Heix!
+Name[eu]=Hatx!
+Exec=qmlscene qml/main.qml
+Icon=assets/HASH.svg
+X-Lomiri-Splash-Image=assets/HASH_Splash.svg
+X-Lomiri-Splash-Color=#007cef
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+Keywords=games;BlockBlast;Hash;Block
+X-Lomiri-Default-Departament-ID=games
