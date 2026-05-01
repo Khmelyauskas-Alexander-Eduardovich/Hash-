@@ -6,10 +6,12 @@
     "hooks": {
         "hash": {
             "apparmor": "hash.apparmor",
-            "desktop":  "hash.desktop"
+            "desktop":  "hash.desktop",
+            "content-hub": "Hash_contentHub.json",
+            "urls": "Hashy_URL_Node.url-dispatcher"
         }
     },
-    "version": "1.0.0",
+    "version": "2.0.0",
     "maintainer": "JasonWalt Bab@ <mardimusa8@gmail.com>",
     "framework" : "@CLICK_FRAMEWORK@"
 }

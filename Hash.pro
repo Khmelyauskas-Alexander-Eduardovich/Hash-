@@ -1,31 +1,52 @@
-QT += qml quick svg sql network gui core
+QT += qml quick sql quickcontrols2 gui core
 CONFIG += c++11
+
 SOURCES += main.cpp
+# RESOURCES += qml.qrc  <-- УДАЛИ ЭТО НАФИГ!
 
+assets.path = /assets
+assets.files = assets/*.svg
+
+icon.path = /assets
+icon.file = assets/HASH_Icon.svg
+
+splash.path = /assets
+splash.files = assets/HASH_Splash.svg
+
+# Теперь настраиваем установку файлов
+qml_files.path = /
+qml_files.files = *.qml
+
+js_files.path = /
+js_files.files = *.js
+
+sounds.path = /Sounds
+sounds.files = Sounds/*.wav
+
+# Обои тоже копируем как файлы
+backgrounds.path = /"Imatges de Background"
+backgrounds.files = "Imatges de Background"/*
+
+# Системные файлы для Clickable
 target.path = /
-INSTALLS += target
 
-# Копируем QML и JS (путь /qml внутри пакета)
-qml_files.path = /qml
-qml_files.files = $$PWD/qml/main.qml $$PWD/qml/GameLogic.js
-INSTALLS += qml_files
+url_dispatcher.path = /
+url_dispatcher.files = Hashy_URL_Node.url-dispatcher
 
-# Копируем системные файлы для Ubuntu Touch (уже без .in)
-desktop.path = /
-desktop.files = $$PWD/hash.desktop
+content_hub.path = /
+content_hub.files = Hash_contentHub.json
 
 manifest.path = /
-manifest.files = $$PWD/manifest.json
+manifest.files = manifest.json
 
 apparmor.path = /
-apparmor.files = $$PWD/hash.apparmor
+apparmor.files = hash.apparmor
 
-INSTALLS += desktop manifest apparmor
+desktop_entry.path = /
+desktop_entry.files = hash.desktop
 
-RESOURCES += qml/qml.qrc \
-             assets/assets.qrc
+avatar_in_game.path = /
+avatar_in_game.files = default.png
 
-# Копируем иконку и сплэш
-assets_files.path = /assets
-assets_files.files = $$PWD/assets/*
-INSTALLS += assets_files
+# Всё это пойдет в пакет .click как есть
+INSTALLS += target manifest apparmor desktop_entry qml_files js_files sounds backgrounds url_dispatcher content_hub assets avatar_in_game

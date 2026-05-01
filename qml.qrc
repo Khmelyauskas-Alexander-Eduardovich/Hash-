@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>GameLogic.js</file>
+        <file>.fonts/aller-light.ttf</file>
+        <file>SettingsPage.qml</file>
+        <file>HighscoresPage.qml</file>
+        <file>ProfilesPage.qml</file>
+        <file>ProfilesList.qml</file>
+        <file>default.png</file>
+        <file>AvatarPicker.qml</file>
+    </qresource>
+</RCC>

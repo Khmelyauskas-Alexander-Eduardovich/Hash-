@@ -2,5 +2,7 @@
     <qresource prefix="/assets">
         <file>HASH.svg</file>
         <file>HASH_Splash.svg</file>
+        <file>HASH_Banner.svg</file>
+        <file>HASH_Logo.svg</file>
     </qresource>
 </RCC>
