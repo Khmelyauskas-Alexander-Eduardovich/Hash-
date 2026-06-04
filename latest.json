@@ -1,0 +1,13 @@
+{
+  "name": "Hash!",
+  "tag_name": "2.0.0",
+  "body": "Category: Games",
+  "author": { "login": "Khmelyauskas-Alexander-Eduardovich" },
+  "assets": [
+    {
+      "name": "hash.jasonwalt-baba_2.0.0_armhf.click",
+      "browser_download_url": "https://github.com/Khmelyauskas-Alexander-Eduardovich/Hash-/releases/download/v2.0.0/hash.jasonwalt-baba_2.0.0_armhf.click",
+      "size": 6553600
+    }
+  ]
+}
